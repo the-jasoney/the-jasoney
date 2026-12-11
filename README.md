@@ -1,3 +1,5 @@
 ### Hi there 👋
+Studying Materials Science @ Norco College
 
-Studying Computer Science at Chaffey College
+Norco College Flight Division
+Norco College Rocketry - Electronics
